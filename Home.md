@@ -23,4 +23,5 @@ This page serves as the official wiki for this project.
 
 ## Releases
 See [planned releases](https://github.com/lyeung/elwood-parent/wiki#planned-releases)
+
 See [official releases](https://github.com/lyeung/elwood-parent/wiki#official-releases)
