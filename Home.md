@@ -22,4 +22,5 @@ This page serves as the official wiki for this project.
 * grunt --force serve
 
 ## Releases
-See [https://github.com/lyeung/elwood-parent/wiki](https://github.com/lyeung/elwood-parent/wiki)
+See [planned releases](https://github.com/lyeung/elwood-parent/wiki#planned-releases)
+See [official releases](https://github.com/lyeung/elwood-parent/wiki#official-releases)
