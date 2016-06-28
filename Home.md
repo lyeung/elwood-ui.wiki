@@ -1,0 +1,20 @@
+# Overview
+This page serves as the official wiki for this project.
+
+## Requirements
+* NodeJS
+* npm
+* bower
+* grunt-cli
+
+## Getting Started elwood-ui
+* Clone the repository
+* https://github.com/lyeung/elwood-ui.git
+* npm install -g grunt-cli
+* npm install -g bower
+* npm install -g yo
+* bower install
+* npm install
+
+## Releases
+See [https://github.com/lyeung/elwood-parent/wiki](https://github.com/lyeung/elwood-parent/wiki)
