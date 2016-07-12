@@ -3,14 +3,16 @@ This page serves as the official wiki for this project.
 
 ## Getting Started elwood-ui
 ### Requirements
-* NodeJS
+* nvm
+* NodeJS 4.4.7
 * npm
 * bower
 * grunt-cli
 
 ### Building this project
-* Clone the repository
-* https://github.com/lyeung/elwood-ui.git
+* Clone the repository from https://github.com/lyeung/elwood-ui.git
+* Install [nvm](https://github.com/creationix/nvm)
+* Install NodeJS 4.4.7 using nvm
 * npm install -g grunt-cli
 * npm install -g bower
 * npm install -g yo
@@ -19,7 +21,7 @@ This page serves as the official wiki for this project.
 
 ### Running this project
 * Ensure elwood-parent is [running](https://github.com/lyeung/elwood-parent/wiki#running-this-project)
-* grunt --force serve
+* grunt erve
 
 ## Releases
 For planned releases [click here](https://github.com/lyeung/elwood-parent/wiki#planned-releases).
